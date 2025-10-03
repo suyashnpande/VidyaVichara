@@ -1,3 +1,3 @@
-# VidyaVichara
-vidhyavichara project --
+
+
 
